@@ -1,0 +1,219 @@
+{
+ "date": "2026-11-30",
+ "mode": "live",
+ "issue": 61,
+ "theme": "AI・デジタル社会",
+ "essays": [
+  {
+   "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261129de83362",
+   "summary": "スタートアップ企業の「Sakana AI」の伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けた準備を進めていることを明らかにしました。生成AIを専門に手がける企業の上場は国内で初めてになるとみ…",
+   "source": "NHK 科学・医療",
+   "published": "2026-11-30T07:51:00+09:00",
+   "theme": "ai",
+   "score": 21.0,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+    "headline": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+    "subhead": "AI・デジタル社会の具体例として読む",
+    "lead": "スタートアップ企業の「Sakana AI」の伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けた準備を進めていることを明らかにしました。生成AIを専門に手がける企業の上場は国内で初めてになるとみ…",
+    "sources": "NHK 科学・医療",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "技術革新による効率化・新産業創出か、雇用の置き換え・格差拡大か",
+    "pros": [
+     "技術革新による効率化・新産業創出"
+    ],
+    "cons": [
+     "雇用の置き換え・格差拡大"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "技術的失業",
+      "definition": ""
+     },
+     {
+      "term": "デジタル・デバイド",
+      "definition": ""
+     },
+     {
+      "term": "アルゴリズムの透明性",
+      "definition": ""
+     },
+     {
+      "term": "プラットフォーム規制",
+      "definition": ""
+     }
+    ],
+    "question": "この技術が社会に広がるとき、誰が得をし誰が損をするのかを整理し、望ましいルールのあり方を提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false
+  },
+  {
+   "title": "教育の政治的中立性「確認・見直し」の学校は7割超 文科省",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261124de80511",
+   "summary": "沖縄県名護市辺野古の沖合で船が転覆し、研修旅行中の高校生など2人が死亡した事故をめぐって、文部科学省は、全国の学校などに行った教育活動の政治的中立性や安全対策に関する調査結果を公表しました。 修学旅…",
+   "source": "NHK 社会",
+   "published": "2026-11-24T16:54:00+09:00",
+   "theme": "education",
+   "score": 21.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo",
+    "bun"
+   ],
+   "paper": {
+    "index_line": "教育の政治的中立性「確認・見直し」の学校は7割超 文科省",
+    "headline": "教育の政治的中立性「確認・見直し」の学校は7割超 文科省",
+    "subhead": "教育・学びの具体例として読む",
+    "lead": "沖縄県名護市辺野古の沖合で船が転覆し、研修旅行中の高校生など2人が死亡した事故をめぐって、文部科学省は、全国の学校などに行った教育活動の政治的中立性や安全対策に関する調査結果を公表しました。 修学旅…",
+    "sources": "NHK 社会",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "画一的な一斉教育の効率か、個別最適な学びか",
+    "pros": [
+     "画一的な一斉教育の効率"
+    ],
+    "cons": [
+     "個別最適な学び"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "教育の機会均等",
+      "definition": ""
+     },
+     {
+      "term": "人的資本",
+      "definition": ""
+     },
+     {
+      "term": "個別最適な学び",
+      "definition": ""
+     },
+     {
+      "term": "文化資本",
+      "definition": ""
+     }
+    ],
+    "question": "この教育課題を解決するために、学校・家庭・社会はそれぞれ何をすべきか。具体策を述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false
+  }
+ ],
+ "english": [
+  {
+   "title": "Labour must go further in tackling child poverty, UK voters say",
+   "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+   "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.Polling of more than 2,000",
+   "source": "The Guardian Economics",
+   "published": "2026-11-29T15:16:13+00:00",
+   "theme": "work",
+   "score": 10,
+   "paper": {
+    "index_line": "Labour must go further in tackling child poverty, UK voters say",
+    "headline": "Labour must go further in tackling child poverty, UK voters say",
+    "subhead": "労働・格差",
+    "lead": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.Polling of more than 2,000",
+    "sources": "The Guardian Economics",
+    "what_happened": "",
+    "keio_angle": "賃金格差・働き方・生産性は経済学部の定番テーマ。「市場の効率 vs 公平」という対立軸で読むと速い。",
+    "vocab": [
+     {
+      "en": "inequality",
+      "ja": "不平等"
+     },
+     {
+      "en": "productivity",
+      "ja": "生産性"
+     },
+     {
+      "en": "wage gap",
+      "ja": "賃金格差"
+     },
+     {
+      "en": "labor shortage",
+      "ja": "人手不足"
+     },
+     {
+      "en": "welfare",
+      "ja": "福祉"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false
+  },
+  {
+   "title": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbm11MFlDSjhwZ2tKYzRhb2hwVkF4dGFrYlhTR1lYaXZSU2xGV2FmU3Jnd3FvbkNaMnZnMUdfdjZYZDc4WEFvb19URFhoSk1FSHlTXzRyakJxcmhfbE4wTFNwUzJRSjB4Y1dqNFR1T1U4R1NqT2E4Qk1PUnVPTVRtN1JJZjBwcDhMMHk3UlF5Zkt4c0U?oc=5",
+   "summary": "",
+   "source": "Fortune",
+   "published": "2026-11-29T19:41:00+00:00",
+   "theme": "tech",
+   "score": 8,
+   "paper": {
+    "index_line": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+    "headline": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics",
+    "subhead": "テクノロジーと社会",
+    "lead": "",
+    "sources": "Fortune",
+    "what_happened": "",
+    "keio_angle": "AI・SNS・プライバシーは経済・商の両方で近年頻出。技術の「便益」と「副作用（格差・依存・監視）」の両面で書かれることが多い。",
+    "vocab": [
+     {
+      "en": "automation",
+      "ja": "自動化"
+     },
+     {
+      "en": "surveillance",
+      "ja": "監視"
+     },
+     {
+      "en": "privacy",
+      "ja": "プライバシー"
+     },
+     {
+      "en": "algorithm",
+      "ja": "アルゴリズム"
+     },
+     {
+      "en": "disrupt",
+      "ja": "（既存の秩序を）混乱・一新させる"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
