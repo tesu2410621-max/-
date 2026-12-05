@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-05",
+ "mode": "review",
+ "issue": 65,
+ "theme": "文化・言語・歴史・メディア",
+ "essays": [
+  {
+   "title": "JASRAC音楽文化賞 東日本大震災被災地などでの音楽教育団体ら",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261118de77941",
+   "summary": "JASRAC＝日本音楽著作権協会が音楽文化の発展に貢献した個人や団体に贈る「JASRAC音楽文化賞」にことしは、東日本大震災の被災地などで子どもたちへの音楽教育を行ってきた団体などが選ばれました。",
+   "source": "NHK 科学・医療",
+   "published": "2026-11-18T20:56:10+09:00",
+   "theme": "culture",
+   "score": 22.5,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "JASRAC音楽文化賞 東日本大震災被災地などでの音楽教育団体ら",
+    "headline": "JASRAC音楽文化賞 東日本大震災被災地などでの音楽教育団体ら",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "JASRAC＝日本音楽著作権協会が音楽文化の発展に貢献した個人や団体に贈る「JASRAC音楽文化賞」にことしは、東日本大震災の被災地などで子どもたちへの音楽教育を行ってきた団体などが選ばれました。",
+    "sources": "NHK 科学・医療",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-19"
+  },
+  {
+   "title": "ロシア外交評論家 ウクライナへの軍事攻撃は一段と激化の見方",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261010de57618",
+   "summary": "ロシアの著名な外交評論家、フョードル・ルキヤノフ氏はNHKとのインタビューで、ロシアは今後、ウクライナへの軍事攻撃を一段と激化させ、ウクライナ東部のドンバス地域を制圧するまで譲歩しないという見通しを示…",
+   "source": "NHK 国際",
+   "published": "2026-10-10T13:54:26+09:00",
+   "theme": "global",
+   "score": 27.0,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "ロシア外交評論家 ウクライナへの軍事攻撃は一段と激化の見方",
+    "headline": "ロシア外交評論家 ウクライナへの軍事攻撃は一段と激化の見方",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "ロシアの著名な外交評論家、フョードル・ルキヤノフ氏はNHKとのインタビューで、ロシアは今後、ウクライナへの軍事攻撃を一段と激化させ、ウクライナ東部のドンバス地域を制圧するまで譲歩しないという見通しを示…",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-14"
+  }
+ ],
+ "english": [
+  {
+   "title": "Africa could curb debt growth with $93 bln in public investment, study finds - Economy - African Media Digest",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZDJqVW5IWGh1YzZCX2RicDk0bXplWVNOUmJtWTVRUGIwVlZkMlhjWlRqVHRUZ0pVX016LVB3VkxZaThKNVh4ei1zLU9hQWdfMldnZUc0RmVyN3VpLXQ3VldfVUQ4RnBxUlVBNVFGWlltcnE4R2wyM1I4aUJHRTlDWEduNmxQS1BzRUFCT1lvR1BTb2gtejhGYVI2QmpJdUloVjJQbjY1aWJtbHc1RjhtRld0SXFrS084MW9LdmpZMEJZeVhSZlZqeW9peTEyWWpzdU15bTFzSQ?oc=5",
+   "summary": "",
+   "source": "Ahram Online",
+   "published": "2026-11-27T11:36:58+00:00",
+   "theme": "econ",
+   "score": 11,
+   "paper": {
+    "index_line": "Africa could curb debt growth with $93 bln in public investment, study finds - Economy - African Media Digest",
+    "headline": "Africa could curb debt growth with $93 bln in public investment, study finds - Economy - African Media Digest",
+    "subhead": "経済・市場",
+    "lead": "",
+    "sources": "Ahram Online",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-28"
+  },
+  {
+   "title": "Labour must go further in tackling child poverty, UK voters say",
+   "link": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+   "summary": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.Polling of more than 2,000",
+   "source": "The Guardian Economics",
+   "published": "2026-11-29T15:16:13+00:00",
+   "theme": "work",
+   "score": 10,
+   "paper": {
+    "index_line": "Labour must go further in tackling child poverty, UK voters say",
+    "headline": "Labour must go further in tackling child poverty, UK voters say",
+    "subhead": "労働・格差",
+    "lead": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as campaigners urge Andy Burnham to include action on the issue in his 10-year plan.Polling of more than 2,000",
+    "sources": "The Guardian Economics",
+    "what_happened": "",
+    "keio_angle": "賃金格差・働き方・生産性は経済学部の定番テーマ。「市場の効率 vs 公平」という対立軸で読むと速い。",
+    "vocab": [
+     {
+      "en": "inequality",
+      "ja": "不平等"
+     },
+     {
+      "en": "productivity",
+      "ja": "生産性"
+     },
+     {
+      "en": "wage gap",
+      "ja": "賃金格差"
+     },
+     {
+      "en": "labor shortage",
+      "ja": "人手不足"
+     },
+     {
+      "en": "welfare",
+      "ja": "福祉"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-30"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
