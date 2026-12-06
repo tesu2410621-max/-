@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-06",
+ "mode": "review",
+ "issue": 66,
+ "theme": "経済・市場・企業",
+ "essays": [
+  {
+   "title": "消費税減税法案“所得応じた支援金 勤労者の3割以上”高市首相",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261106de71419",
+   "summary": "高市総理大臣は、食料品の消費税減税関連法案を審議している衆議院の委員会に出席し、減税にあわせて導入するとしている所得に応じた支援金について、勤労者の3割以上を対象とする方向で検討する考えを示しました。",
+   "source": "NHK 政治",
+   "published": "2026-11-06T11:46:00+09:00",
+   "theme": "economy",
+   "score": 36.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "消費税減税法案“所得応じた支援金 勤労者の3割以上”高市首相",
+    "headline": "消費税減税法案“所得応じた支援金 勤労者の3割以上”高市首相",
+    "subhead": "経済・市場・企業の具体例として読む",
+    "lead": "高市総理大臣は、食料品の消費税減税関連法案を審議している衆議院の委員会に出席し、減税にあわせて導入するとしている所得に応じた支援金について、勤労者の3割以上を対象とする方向で検討する考えを示しました。",
+    "sources": "NHK 政治",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "市場メカニズムに委ねるか、政府が介入して是正するか",
+    "pros": [
+     "市場メカニズムに委ねる"
+    ],
+    "cons": [
+     "政府が介入して是正する"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "市場の失敗",
+      "definition": ""
+     },
+     {
+      "term": "インセンティブ",
+      "definition": ""
+     },
+     {
+      "term": "トレードオフ",
+      "definition": ""
+     },
+     {
+      "term": "財政の持続可能性",
+      "definition": ""
+     }
+    ],
+    "question": "この経済ニュースが家計・企業・政府にどう影響するかを整理し、望ましい政策対応を論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-08"
+  },
+  {
+   "title": "政府のAI改革原則の原案 \"AI活用前提に規制や制度見直しを\"",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261124de80568",
+   "summary": "AIのさらなる活用に向けた政府の指針となる「AI・デジタル改革原則」の原案が示され、規制や制度などをAIの活用を前提として設計し直すとともに、最終責任は人が負うなどとした基本理念を盛り込んでいます。",
+   "source": "NHK 社会",
+   "published": "2026-11-24T15:29:00+09:00",
+   "theme": "ai",
+   "score": 27.0,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "政府のAI改革原則の原案 \"AI活用前提に規制や制度見直しを\"",
+    "headline": "政府のAI改革原則の原案 \"AI活用前提に規制や制度見直しを\"",
+    "subhead": "AI・デジタル社会の具体例として読む",
+    "lead": "AIのさらなる活用に向けた政府の指針となる「AI・デジタル改革原則」の原案が示され、規制や制度などをAIの活用を前提として設計し直すとともに、最終責任は人が負うなどとした基本理念を盛り込んでいます。",
+    "sources": "NHK 社会",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "技術革新による効率化・新産業創出か、雇用の置き換え・格差拡大か",
+    "pros": [
+     "技術革新による効率化・新産業創出"
+    ],
+    "cons": [
+     "雇用の置き換え・格差拡大"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "技術的失業",
+      "definition": ""
+     },
+     {
+      "term": "デジタル・デバイド",
+      "definition": ""
+     },
+     {
+      "term": "アルゴリズムの透明性",
+      "definition": ""
+     },
+     {
+      "term": "プラットフォーム規制",
+      "definition": ""
+     }
+    ],
+    "question": "この技術が社会に広がるとき、誰が得をし誰が損をするのかを整理し、望ましいルールのあり方を提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-26"
+  }
+ ],
+ "english": [
+  {
+   "title": "Tech market sell-off deepens amid fears over US inflation and AI debt",
+   "link": "https://www.theguardian.com/business/2026/oct/15/tech-market-sell-off-deepens-amid-fears-over-us-inflation-and-ai-debt",
+   "summary": "Chip makers and tech investors such as Samsung and SoftBank plunge as potential interest rate hikes spook marketsBusiness news – live updatesLarry Elliott: the global economy is muddling through. But a storm is comingAn accelerating sell-off of AI-linked shares has hit global markets, as fears over ",
+   "source": "The Guardian Economics",
+   "published": "2026-10-15T14:33:12+00:00",
+   "theme": "econ",
+   "score": 11,
+   "paper": {
+    "index_line": "Tech market sell-off deepens amid fears over US inflation and AI debt",
+    "headline": "Tech market sell-off deepens amid fears over US inflation and AI debt",
+    "subhead": "経済・市場",
+    "lead": "Chip makers and tech investors such as Samsung and SoftBank plunge as potential interest rate hikes spook marketsBusiness news – live updatesLarry Elliott: the global economy is muddling through. But a storm is comingAn accelerating sell-off of AI-linked shares has hit global markets, as fears over ",
+    "sources": "The Guardian Economics",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-16"
+  },
+  {
+   "title": "Diverse consumer purchase paths emerging: study reveals how consumers research and shop across channels",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSDVfWkN4Zk9PcVhTOHBiSHdGMW1XV3k3dDIyaE83UUhGTktlQ2dsdFRlbTU4R3hWSHBYMkUzMWU2cFBZRWtLaDJhMk15OWtNdUp0RzBBZHVFendjZ0hucUxia08xNENoLXVndjRwTXNpTkRTVS1fQmhSdUNMTTJUY0w5d09Bcjlmck1iVno1YkRKQUdSUzlkU0JkOTZ3ZVVWNWRTNC1nZWpteWJDN3JfbEdXSlRwQ2k5Zjd0VmlR?oc=5",
+   "summary": "",
+   "source": "Mi-3.com.au.",
+   "published": "2026-11-26T23:20:56+00:00",
+   "theme": "business",
+   "score": 10,
+   "paper": {
+    "index_line": "Diverse consumer purchase paths emerging: study reveals how consumers research and shop across channels",
+    "headline": "Diverse consumer purchase paths emerging: study reveals how consumers research and shop across channels",
+    "subhead": "ビジネス・経営・消費",
+    "lead": "",
+    "sources": "Mi-3.com.au.",
+    "what_happened": "",
+    "keio_angle": "商学部の長文ではマーケティング・消費者行動・企業戦略が定番。「なぜ人は買うのか」という行動経済学の視点が効く。",
+    "vocab": [
+     {
+      "en": "consumer behavior",
+      "ja": "消費者行動"
+     },
+     {
+      "en": "revenue",
+      "ja": "収益"
+     },
+     {
+      "en": "brand loyalty",
+      "ja": "ブランドへの愛着"
+     },
+     {
+      "en": "competitor",
+      "ja": "競合他社"
+     },
+     {
+      "en": "stakeholder",
+      "ja": "利害関係者"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-27"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
