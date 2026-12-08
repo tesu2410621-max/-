@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-08",
+ "mode": "review",
+ "issue": 68,
+ "theme": "防災・リスク社会",
+ "essays": [
+  {
+   "title": "韓国 金融機関で個人情報漏えい相次ぐ AI悪用のサイバー攻撃か",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261006de55577",
+   "summary": "韓国で金融機関のシステムが不正にアクセスされ、顧客の個人情報が漏えいする被害が相次いでいます。イ・ジェミョン（李在明）大統領はAIを悪用したサイバー攻撃の可能性があるとしてセキュリティー対策の強化を指…",
+   "source": "NHK 国際",
+   "published": "2026-10-06T23:53:00+09:00",
+   "theme": "ai",
+   "score": 27.0,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "韓国 金融機関で個人情報漏えい相次ぐ AI悪用のサイバー攻撃か",
+    "headline": "韓国 金融機関で個人情報漏えい相次ぐ AI悪用のサイバー攻撃か",
+    "subhead": "AI・デジタル社会の具体例として読む",
+    "lead": "韓国で金融機関のシステムが不正にアクセスされ、顧客の個人情報が漏えいする被害が相次いでいます。イ・ジェミョン（李在明）大統領はAIを悪用したサイバー攻撃の可能性があるとしてセキュリティー対策の強化を指…",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "技術革新による効率化・新産業創出か、雇用の置き換え・格差拡大か",
+    "pros": [
+     "技術革新による効率化・新産業創出"
+    ],
+    "cons": [
+     "雇用の置き換え・格差拡大"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "技術的失業",
+      "definition": ""
+     },
+     {
+      "term": "デジタル・デバイド",
+      "definition": ""
+     },
+     {
+      "term": "アルゴリズムの透明性",
+      "definition": ""
+     },
+     {
+      "term": "プラットフォーム規制",
+      "definition": ""
+     }
+    ],
+    "question": "この技術が社会に広がるとき、誰が得をし誰が損をするのかを整理し、望ましいルールのあり方を提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-07"
+  },
+  {
+   "title": "政治家は「代理人」か「代表」か 消費減税をめぐる民主主義の対立 [消費税減税 給付付き税額控除]",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9feFRvcm5pTklrc2JuTmM3Y2FYM3k1UlR6WFFPQjlnNHdObWdEQ3lMdHdUYXMycm5FZ1RjeGhMaUlwME83Y2FnTjNoTFR4MmdsYXZjdm5yRmMySmg1aWIzdHVsOTlZUUU?oc=5",
+   "summary": "",
+   "source": "朝日新聞",
+   "published": "2026-10-19T23:00:00+00:00",
+   "theme": "economy",
+   "score": 36.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "政治家は「代理人」か「代表」か 消費減税をめぐる民主主義の対立 [消費税減税 給付付き税額控除]",
+    "headline": "政治家は「代理人」か「代表」か 消費減税をめぐる民主主義の対立 [消費税減税 給付付き税額控除]",
+    "subhead": "経済・市場・企業の具体例として読む",
+    "lead": "",
+    "sources": "朝日新聞",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "市場メカニズムに委ねるか、政府が介入して是正するか",
+    "pros": [
+     "市場メカニズムに委ねる"
+    ],
+    "cons": [
+     "政府が介入して是正する"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "市場の失敗",
+      "definition": ""
+     },
+     {
+      "term": "インセンティブ",
+      "definition": ""
+     },
+     {
+      "term": "トレードオフ",
+      "definition": ""
+     },
+     {
+      "term": "財政の持続可能性",
+      "definition": ""
+     }
+    ],
+    "question": "この経済ニュースが家計・企業・政府にどう影響するかを整理し、望ましい政策対応を論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-21"
+  }
+ ],
+ "english": [
+  {
+   "title": "Structural changes in economy, policy intensification must to achieve Telangana’s economic targets: CESS decadal study",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbHg5bWpDYkV3WTdqUWlMSlltbFY5VUh3b3hFRUhtTEVxTk8xcHRWMUdVY2F5QVVGbEZPYjRZTVc2cmx4a3lzdVJlTkwtUWtDQkR0blhHUnhUUVlEc1gyeGxLbC12eWdkZGZNVzNIdmV0NEd2cEVBVzJvdl8zRk1sSmZLWkl0TVVHZEZYNl9Fd2cyMUVTbkh2Zmt0NERSY0JZV3VwUzYySmpVWGRjOW44UkxueXpBV2M4STV6bTJHVE9scFdCQ2MxYXJhUnR0eVRYaVMtejBnSzl1Znp4RFhhR0UzR0tBQzVSaUYtTk5VWGtmNmxvMjZjdzd6bmRlZkNPSDdOZ1ZCRdIBjgJBVV95cUxPcE5wcnBUUlNkdWpRNDU4NmVIeHQ3eXVRNHZpbDFWOEROLXRQdWIzdVNqcFFZZ0tQa1hpYWY1WG9oYlZ1ZUhhWHhIeTVxUlY3a3ppXzBpNzFHQ1dWM1Z5NFZCVkVQTHlFWUstMWdVSG0wYmF0dENnMThqRWcya2FzUHBVV0k3QjNDLVFkUFc1aHFFVDVCU1NfNTZoOWg2aGRTRjJYM1JRSnYwUlBNTmIzZkI5TXZrUHZrb0VEb29UNVJpeTZwZWNwVmhCZ0NfVXZFQ2p1UGlrc2Vla2lSRnZnWUZJR2o4RkhkcTFsb0c2aGFvV2p3MUlkOXAzUWZSYlJ0TU5VcmVWYWQ0TFkxYnc?oc=5",
+   "summary": "",
+   "source": "The Hindu",
+   "published": "2026-11-13T10:27:07+00:00",
+   "theme": "econ",
+   "score": 10,
+   "paper": {
+    "index_line": "Structural changes in economy, policy intensification must to achieve Telangana’s economic targets: CESS decadal study",
+    "headline": "Structural changes in economy, policy intensification must to achieve Telangana’s economic targets: CESS decadal study",
+    "subhead": "経済・市場",
+    "lead": "",
+    "sources": "The Hindu",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-14"
+  },
+  {
+   "title": "Increased air pollution linked to more night-time coughing, UK-led study finds",
+   "link": "https://www.theguardian.com/environment/2026/oct/02/increased-air-pollution-link-night-time-coughing-uk-study-cambridge",
+   "summary": "‘Day-to-day’ symptom of harmful emissions, which in turn can disrupt sleep, can be overlooked, say researchersNew research has found that increased air pollution is associated with more night-time coughing, leading to disturbed sleep.Most air pollution research looks at symptoms that are severe enou",
+   "source": "The Guardian Environment",
+   "published": "2026-10-02T05:00:11+00:00",
+   "theme": "environment",
+   "score": 10,
+   "paper": {
+    "index_line": "Increased air pollution linked to more night-time coughing, UK-led study finds",
+    "headline": "Increased air pollution linked to more night-time coughing, UK-led study finds",
+    "subhead": "環境・エネルギー",
+    "lead": "‘Day-to-day’ symptom of harmful emissions, which in turn can disrupt sleep, can be overlooked, say researchersNew research has found that increased air pollution is associated with more night-time coughing, leading to disturbed sleep.Most air pollution research looks at symptoms that are severe enou",
+    "sources": "The Guardian Environment",
+    "what_happened": "",
+    "keio_angle": "気候変動は「外部性」「共有地の悲劇」など経済学の概念と結びつけて出題されやすい。",
+    "vocab": [
+     {
+      "en": "emissions",
+      "ja": "排出（量）"
+     },
+     {
+      "en": "externality",
+      "ja": "外部性"
+     },
+     {
+      "en": "sustainable",
+      "ja": "持続可能な"
+     },
+     {
+      "en": "fossil fuel",
+      "ja": "化石燃料"
+     },
+     {
+      "en": "mitigate",
+      "ja": "緩和する"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-03"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
