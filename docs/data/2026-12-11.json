@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-11",
+ "mode": "review",
+ "issue": 71,
+ "theme": "文化・言語・歴史・メディア",
+ "essays": [
+  {
+   "title": "米中 関税引き下げのための「貿易委員会」初会合開く",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261114de75960",
+   "summary": "アメリカと中国は、関税の引き下げなどを検討するために設立した「貿易委員会」の初めての会合をオンライン形式で開きました。両国は来週、中国で開かれるAPEC＝アジア太平洋経済協力会議にあわせて、首脳会談を…",
+   "source": "NHK 国際",
+   "published": "2026-11-15T05:45:34+09:00",
+   "theme": "global",
+   "score": 25.5,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "米中 関税引き下げのための「貿易委員会」初会合開く",
+    "headline": "米中 関税引き下げのための「貿易委員会」初会合開く",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "アメリカと中国は、関税の引き下げなどを検討するために設立した「貿易委員会」の初めての会合をオンライン形式で開きました。両国は来週、中国で開かれるAPEC＝アジア太平洋経済協力会議にあわせて、首脳会談を…",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-15"
+  },
+  {
+   "title": "北朝鮮メディア AI搭載の新型魚雷の発射実験を実施と報道",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261017de60903",
+   "summary": "北朝鮮のメディアは、15日、AI＝人工知能が導入された新型の魚雷の発射実験が行われ、性能が立証されたと伝えました。",
+   "source": "NHK 国際",
+   "published": "2026-10-17T16:21:00+09:00",
+   "theme": "culture",
+   "score": 19.5,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "北朝鮮メディア AI搭載の新型魚雷の発射実験を実施と報道",
+    "headline": "北朝鮮メディア AI搭載の新型魚雷の発射実験を実施と報道",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "北朝鮮のメディアは、15日、AI＝人工知能が導入された新型の魚雷の発射実験が行われ、性能が立証されたと伝えました。",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-18"
+  }
+ ],
+ "english": [
+  {
+   "title": "Send us your questions for economist Isabella Weber on inflation and affordability",
+   "link": "https://www.theguardian.com/business/2026/oct/09/send-us-your-questions-for-economist-isabella-weber-on-inflation-and-affordability",
+   "summary": "First Edition newsletter will be hosting a reader Q&A with economist Isabella Weber, a leading voice on inflation, affordability and cost of living and now’s your chance to put your questions to her Isabella Weber is one of the most sought-after and influential economists of her generation, and has ",
+   "source": "The Guardian Economics",
+   "published": "2026-10-09T11:08:55+00:00",
+   "theme": "econ",
+   "score": 10,
+   "paper": {
+    "index_line": "Send us your questions for economist Isabella Weber on inflation and affordability",
+    "headline": "Send us your questions for economist Isabella Weber on inflation and affordability",
+    "subhead": "経済・市場",
+    "lead": "First Edition newsletter will be hosting a reader Q&A with economist Isabella Weber, a leading voice on inflation, affordability and cost of living and now’s your chance to put your questions to her Isabella Weber is one of the most sought-after and influential economists of her generation, and has ",
+    "sources": "The Guardian Economics",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-10"
+  },
+  {
+   "title": "Surge of US datacenters adds equivalent of Denmark’s annual emissions, study finds",
+   "link": "https://www.theguardian.com/us-news/2026/nov/16/datacenter-emissions-study",
+   "summary": "‘Hyperscaler’ datacenters across country draw upon dirtier power sources to meet vast energy needs, research showsThe frantic buildout of “hyperscaler” datacenters in the US has collectively caused planet-heating emissions of about the same scale as Denmark emits in a year, new research has found.In",
+   "source": "The Guardian Environment",
+   "published": "2026-11-16T16:00:47+00:00",
+   "theme": "environment",
+   "score": 9,
+   "paper": {
+    "index_line": "Surge of US datacenters adds equivalent of Denmark’s annual emissions, study finds",
+    "headline": "Surge of US datacenters adds equivalent of Denmark’s annual emissions, study finds",
+    "subhead": "環境・エネルギー",
+    "lead": "‘Hyperscaler’ datacenters across country draw upon dirtier power sources to meet vast energy needs, research showsThe frantic buildout of “hyperscaler” datacenters in the US has collectively caused planet-heating emissions of about the same scale as Denmark emits in a year, new research has found.In",
+    "sources": "The Guardian Environment",
+    "what_happened": "",
+    "keio_angle": "気候変動は「外部性」「共有地の悲劇」など経済学の概念と結びつけて出題されやすい。",
+    "vocab": [
+     {
+      "en": "emissions",
+      "ja": "排出（量）"
+     },
+     {
+      "en": "externality",
+      "ja": "外部性"
+     },
+     {
+      "en": "sustainable",
+      "ja": "持続可能な"
+     },
+     {
+      "en": "fossil fuel",
+      "ja": "化石燃料"
+     },
+     {
+      "en": "mitigate",
+      "ja": "緩和する"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-17"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
