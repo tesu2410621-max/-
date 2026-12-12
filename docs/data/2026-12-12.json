@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-12",
+ "mode": "review",
+ "issue": 72,
+ "theme": "経済・市場・企業",
+ "essays": [
+  {
+   "title": "企業でのAI実務から､社会課題に挑むAI研究へ｡生成AI時代｢データから価値を引き出せる人材｣の条件",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCVEdEOVJDUDVtXy1aSFdZSXFUaDhFbU5NU25wVW1BSjNWbzZWeXQtU1kyczlIa1cyLWNlMVU3NGItZFluU0V4bWpHWE5Vai1LYkE?oc=5",
+   "summary": "",
+   "source": "東洋経済オンライン",
+   "published": "2026-10-26T00:00:00+00:00",
+   "theme": "ai",
+   "score": 25.5,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "企業でのAI実務から､社会課題に挑むAI研究へ｡生成AI時代｢データから価値を引き出せる人材｣の条件",
+    "headline": "企業でのAI実務から､社会課題に挑むAI研究へ｡生成AI時代｢データから価値を引き出せる人材｣の条件",
+    "subhead": "AI・デジタル社会の具体例として読む",
+    "lead": "",
+    "sources": "東洋経済オンライン",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "技術革新による効率化・新産業創出か、雇用の置き換え・格差拡大か",
+    "pros": [
+     "技術革新による効率化・新産業創出"
+    ],
+    "cons": [
+     "雇用の置き換え・格差拡大"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "技術的失業",
+      "definition": ""
+     },
+     {
+      "term": "デジタル・デバイド",
+      "definition": ""
+     },
+     {
+      "term": "アルゴリズムの透明性",
+      "definition": ""
+     },
+     {
+      "term": "プラットフォーム規制",
+      "definition": ""
+     }
+    ],
+    "question": "この技術が社会に広がるとき、誰が得をし誰が損をするのかを整理し、望ましいルールのあり方を提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-27"
+  },
+  {
+   "title": "片山財務相 消費税減税終了時“支援金で負担感和らげたい”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261023de64171",
+   "summary": "食料品の消費税減税関連法案が衆議院の委員会で実質的な審議に入り、片山財務大臣は、減税開始から2年後に税率を元に戻す際、同時に支援金を支給することで、消費者の負担感を和らげたいという考えを示しました。",
+   "source": "NHK 政治",
+   "published": "2026-10-23T22:34:37+09:00",
+   "theme": "economy",
+   "score": 33.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "片山財務相 消費税減税終了時“支援金で負担感和らげたい”",
+    "headline": "片山財務相 消費税減税終了時“支援金で負担感和らげたい”",
+    "subhead": "経済・市場・企業の具体例として読む",
+    "lead": "食料品の消費税減税関連法案が衆議院の委員会で実質的な審議に入り、片山財務大臣は、減税開始から2年後に税率を元に戻す際、同時に支援金を支給することで、消費者の負担感を和らげたいという考えを示しました。",
+    "sources": "NHK 政治",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "市場メカニズムに委ねるか、政府が介入して是正するか",
+    "pros": [
+     "市場メカニズムに委ねる"
+    ],
+    "cons": [
+     "政府が介入して是正する"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "市場の失敗",
+      "definition": ""
+     },
+     {
+      "term": "インセンティブ",
+      "definition": ""
+     },
+     {
+      "term": "トレードオフ",
+      "definition": ""
+     },
+     {
+      "term": "財政の持続可能性",
+      "definition": ""
+     }
+    ],
+    "question": "この経済ニュースが家計・企業・政府にどう影響するかを整理し、望ましい政策対応を論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-25"
+  }
+ ],
+ "english": [
+  {
+   "title": "Circular economy practices play a strong role in decoupling carbon emissions from economic growth",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMFcySWtpUDVUUU1GOVJEQ2RaYm84QTFpeW5pTTR5dUNINkVDOF9xZUtpS19EWkgxX3U3WXRjRHVDLVQ5R2x3dXJLd01GeS1CaDdoRjBOdWhIOVduckJDdzFqcm1yOEh3U1lvcElOZ1dVLVZpQUgxRktSVVp5YVFCZ2ZqdjNCa01takMzMUx1LWdnWm15cTQ5TEZHYy16bDk0Y2JaT3F0S3R0VlJsX2llSUhVZXNCbGJBUXJyZzVIVDZHR291VGVUaWhMS3YxU21NT0FpRC01WQ?oc=5",
+   "summary": "",
+   "source": "Sustainability Online",
+   "published": "2026-11-25T07:13:12+00:00",
+   "theme": "econ",
+   "score": 9,
+   "paper": {
+    "index_line": "Circular economy practices play a strong role in decoupling carbon emissions from economic growth",
+    "headline": "Circular economy practices play a strong role in decoupling carbon emissions from economic growth",
+    "subhead": "経済・市場",
+    "lead": "",
+    "sources": "Sustainability Online",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-26"
+  },
+  {
+   "title": "‘Progress takes time’: Stonewall CEO on turning down the heat on the trans debate",
+   "link": "https://www.theguardian.com/society/2026/nov/01/progress-takes-time-stonewall-ceo-on-turning-down-the-heat-on-the-trans-debate",
+   "summary": "Leader is charting a course through troubled waters as a new survey finds trans people feel more pessimistic about social acceptance after combative decadeTransgender people fear social acceptance is going into reverse and some are retreating from public spaces, according to the first major analysis",
+   "source": "The Guardian Law",
+   "published": "2026-11-01T08:00:06+00:00",
+   "theme": "business",
+   "score": 9,
+   "paper": {
+    "index_line": "‘Progress takes time’: Stonewall CEO on turning down the heat on the trans debate",
+    "headline": "‘Progress takes time’: Stonewall CEO on turning down the heat on the trans debate",
+    "subhead": "ビジネス・経営・消費",
+    "lead": "Leader is charting a course through troubled waters as a new survey finds trans people feel more pessimistic about social acceptance after combative decadeTransgender people fear social acceptance is going into reverse and some are retreating from public spaces, according to the first major analysis",
+    "sources": "The Guardian Law",
+    "what_happened": "",
+    "keio_angle": "商学部の長文ではマーケティング・消費者行動・企業戦略が定番。「なぜ人は買うのか」という行動経済学の視点が効く。",
+    "vocab": [
+     {
+      "en": "consumer behavior",
+      "ja": "消費者行動"
+     },
+     {
+      "en": "revenue",
+      "ja": "収益"
+     },
+     {
+      "en": "brand loyalty",
+      "ja": "ブランドへの愛着"
+     },
+     {
+      "en": "competitor",
+      "ja": "競合他社"
+     },
+     {
+      "en": "stakeholder",
+      "ja": "利害関係者"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-02"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
