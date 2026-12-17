@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-17",
+ "mode": "review",
+ "issue": 76,
+ "theme": "国際関係・安全保障",
+ "essays": [
+  {
+   "title": "日本文化支える「匠の技」文化庁がフェア…名古屋で来月５、６日 文化財修理・保存技術など披露：地域ニュース",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kRVVXbktZV3RGZXJBZTlyTldVZ0tzeDBNcERxTDMyMEY5aDRMU2p2TkdiYnJkMjRrN01Fb1Z3Ml84RVp2R04zclQwZ3RMU0JQN0NKSWNsSDNKLWdkWmxZeXQtOFBsQzFSQjFfZ1BMaXo?oc=5",
+   "summary": "",
+   "source": "読売新聞",
+   "published": "2026-11-25T02:00:00+00:00",
+   "theme": "culture",
+   "score": 18.0,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "日本文化支える「匠の技」文化庁がフェア…名古屋で来月５、６日 文化財修理・保存技術など披露：地域ニュース",
+    "headline": "日本文化支える「匠の技」文化庁がフェア…名古屋で来月５、６日 文化財修理・保存技術など披露：地域ニュース",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "",
+    "sources": "読売新聞",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-25"
+  },
+  {
+   "title": "国連人権理事会「イスラエルが西岸地区で『人道に対する罪』」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261027de66534",
+   "summary": "国連人権理事会の調査委員会は3年前のガザ地区での戦闘開始以降、イスラエルが占領下のヨルダン川西岸のパレスチナ人に対し、多数の殺害行為や性暴力など「人道に対する罪」を犯しているとする報告書を発表しました…",
+   "source": "NHK 国際",
+   "published": "2026-10-27T18:25:00+09:00",
+   "theme": "global",
+   "score": 25.5,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "国連人権理事会「イスラエルが西岸地区で『人道に対する罪』」",
+    "headline": "国連人権理事会「イスラエルが西岸地区で『人道に対する罪』」",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "国連人権理事会の調査委員会は3年前のガザ地区での戦闘開始以降、イスラエルが占領下のヨルダン川西岸のパレスチナ人に対し、多数の殺害行為や性暴力など「人道に対する罪」を犯しているとする報告書を発表しました…",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-28"
+  }
+ ],
+ "english": [
+  {
+   "title": "Russia-Africa Summit: Can Moscow Turn Political Ties Into Trade, Investment and Economic Growth?",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdzdnRDl6MFFaNG9EUkFVeE56Z1NEeVAyMWNYMWNxakx3Qkp1bnFmaXV6b1czWE4yZUhNdHNBSVYtdDZHbndkd3F2M2NVNU1UNGZTYV9GWks1VTJrSDlUU19rWEVsN1FOT3VCVm9uTllURU9XQkk0ZDlWNmUyMWVSTndKVmNPRkVEQlp4bm9qQ0tDMlNXQVFUNFloNFo4VHlUd1VsM29FMUM0VGhra204bTl1MGhPS2hGUFFYWGlfa1IyV3Rra1dsMVltNmw?oc=5",
+   "summary": "",
+   "source": "Modern Diplomacy",
+   "published": "2026-10-24T22:00:25+00:00",
+   "theme": "econ",
+   "score": 9,
+   "paper": {
+    "index_line": "Russia-Africa Summit: Can Moscow Turn Political Ties Into Trade, Investment and Economic Growth?",
+    "headline": "Russia-Africa Summit: Can Moscow Turn Political Ties Into Trade, Investment and Economic Growth?",
+    "subhead": "経済・市場",
+    "lead": "",
+    "sources": "Modern Diplomacy",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-26"
+  },
+  {
+   "title": "The climate fight has one great ally. You just can’t look at it directly | Bill McKibben",
+   "link": "https://www.theguardian.com/commentisfree/2026/sep/23/climate-un-clean-energy-2030",
+   "summary": "There is hope in solar power. As the UN meets, we are urging leaders to pursue a clear goal: clean energy for all by 2030Our message to global leaders: we need solar power everywhere by the decade’s endAs climate experts from around the world gather in New York for their annual week of talking throu",
+   "source": "The Guardian Environment",
+   "published": "2026-09-23T10:00:46+00:00",
+   "theme": "environment",
+   "score": 9,
+   "paper": {
+    "index_line": "The climate fight has one great ally. You just can’t look at it directly | Bill McKibben",
+    "headline": "The climate fight has one great ally. You just can’t look at it directly | Bill McKibben",
+    "subhead": "環境・エネルギー",
+    "lead": "There is hope in solar power. As the UN meets, we are urging leaders to pursue a clear goal: clean energy for all by 2030Our message to global leaders: we need solar power everywhere by the decade’s endAs climate experts from around the world gather in New York for their annual week of talking throu",
+    "sources": "The Guardian Environment",
+    "what_happened": "",
+    "keio_angle": "気候変動は「外部性」「共有地の悲劇」など経済学の概念と結びつけて出題されやすい。",
+    "vocab": [
+     {
+      "en": "emissions",
+      "ja": "排出（量）"
+     },
+     {
+      "en": "externality",
+      "ja": "外部性"
+     },
+     {
+      "en": "sustainable",
+      "ja": "持続可能な"
+     },
+     {
+      "en": "fossil fuel",
+      "ja": "化石燃料"
+     },
+     {
+      "en": "mitigate",
+      "ja": "緩和する"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-09-30"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
