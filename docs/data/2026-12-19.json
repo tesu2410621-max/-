@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-19",
+ "mode": "review",
+ "issue": 78,
+ "theme": "文化・言語・歴史・メディア",
+ "essays": [
+  {
+   "title": "【詳しく】ガザ停戦1年 イスラエル軍攻撃続く 厳しい人道状況",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261010de57532",
+   "summary": "パレスチナのガザ地区でイスラエルとイスラム組織ハマスの停戦合意が発効して1年ですが、イスラエル軍は断続的に攻撃を行っています。この1年間の死者は1400人以上と発表され厳しい人道状況が続いています。",
+   "source": "NHK 国際",
+   "published": "2026-10-10T05:20:56+09:00",
+   "theme": "global",
+   "score": 25.5,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "【詳しく】ガザ停戦1年 イスラエル軍攻撃続く 厳しい人道状況",
+    "headline": "【詳しく】ガザ停戦1年 イスラエル軍攻撃続く 厳しい人道状況",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "パレスチナのガザ地区でイスラエルとイスラム組織ハマスの停戦合意が発効して1年ですが、イスラエル軍は断続的に攻撃を行っています。この1年間の死者は1400人以上と発表され厳しい人道状況が続いています。",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-10"
+  },
+  {
+   "title": "ウクライナ支援の有志連合 初の軍事演習をメディアに公開",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261121de79750",
+   "summary": "ウクライナを支援する有志連合による初めての大規模な軍事演習が20日、メディアに公開され、各国の部隊はウクライナの安全の保証に向けて現地で活動するため、連携を確認していました。",
+   "source": "NHK 国際",
+   "published": "2026-11-21T21:30:45+09:00",
+   "theme": "culture",
+   "score": 18.0,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "ウクライナ支援の有志連合 初の軍事演習をメディアに公開",
+    "headline": "ウクライナ支援の有志連合 初の軍事演習をメディアに公開",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "ウクライナを支援する有志連合による初めての大規模な軍事演習が20日、メディアに公開され、各国の部隊はウクライナの安全の保証に向けて現地で活動するため、連携を確認していました。",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-23"
+  }
+ ],
+ "english": [
+  {
+   "title": "UK growth forecast upgraded but higher energy prices to hit economy next year",
+   "link": "https://www.bbc.co.uk/news/articles/cmglw0r21zexo?at_medium=RSS&at_campaign=rss",
+   "summary": "The prediction from the IMF comes as final preparations are being made for the first Budget under Prime Minister Andy Burnham.",
+   "source": "BBC Business",
+   "published": "2026-10-13T09:38:54+00:00",
+   "theme": "econ",
+   "score": 9,
+   "paper": {
+    "index_line": "UK growth forecast upgraded but higher energy prices to hit economy next year",
+    "headline": "UK growth forecast upgraded but higher energy prices to hit economy next year",
+    "subhead": "経済・市場",
+    "lead": "The prediction from the IMF comes as final preparations are being made for the first Budget under Prime Minister Andy Burnham.",
+    "sources": "BBC Business",
+    "what_happened": "",
+    "keio_angle": "インフレ・金利・貿易摩擦は経済学部の長文で頻出。「需要と供給」「インセンティブ」「比較優位」で説明できるか意識しよう。",
+    "vocab": [
+     {
+      "en": "inflation",
+      "ja": "インフレ"
+     },
+     {
+      "en": "tariff",
+      "ja": "関税"
+     },
+     {
+      "en": "incentive",
+      "ja": "誘因"
+     },
+     {
+      "en": "comparative advantage",
+      "ja": "比較優位"
+     },
+     {
+      "en": "fiscal",
+      "ja": "財政の"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-14"
+  },
+  {
+   "title": "Water levels fell sharply in world’s rivers and lakes in two hottest years on record, study finds",
+   "link": "https://www.theguardian.com/environment/2026/nov/26/water-levels-fall-rivers-lakes-reservoirs-global-study",
+   "summary": "Researchers say effects particularly felt in South America where levels plunged even as some areas had extreme rainExtreme global heat caused an unprecedented decline in the water levels of lakes, rivers and reservoirs around the world in 2023 and 2024, an international study has found.The analysis ",
+   "source": "The Guardian Environment",
+   "published": "2026-11-26T19:00:41+00:00",
+   "theme": "society",
+   "score": 8,
+   "paper": {
+    "index_line": "Water levels fell sharply in world’s rivers and lakes in two hottest years on record, study finds",
+    "headline": "Water levels fell sharply in world’s rivers and lakes in two hottest years on record, study finds",
+    "subhead": "社会・心理・教育",
+    "lead": "Researchers say effects particularly felt in South America where levels plunged even as some areas had extreme rainExtreme global heat caused an unprecedented decline in the water levels of lakes, rivers and reservoirs around the world in 2023 and 2024, an international study has found.The analysis ",
+    "sources": "The Guardian Environment",
+    "what_happened": "",
+    "keio_angle": "心理学・行動科学の実験を紹介する英文は経済・商ともに多い。「実験の設定→結果→解釈」の流れを追う練習になる。",
+    "vocab": [
+     {
+      "en": "cognitive bias",
+      "ja": "認知バイアス"
+     },
+     {
+      "en": "well-being",
+      "ja": "幸福"
+     },
+     {
+      "en": "hypothesis",
+      "ja": "仮説"
+     },
+     {
+      "en": "demographic",
+      "ja": "人口統計の"
+     },
+     {
+      "en": "conformity",
+      "ja": "同調"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-27"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
