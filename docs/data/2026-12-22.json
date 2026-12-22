@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-22",
+ "mode": "review",
+ "issue": 81,
+ "theme": "環境・エネルギー",
+ "essays": [
+  {
+   "title": "片山財務相 消費税減税法案 支援金の対象“データ精査し確定”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261116de76659",
+   "summary": "食料品の消費税減税関連法案をめぐり片山財務大臣は、高市総理大臣が所得に応じた支援金の対象を勤労者の5割以上とする方向で検討する考えを示したことを受けて、最新のデータを精査しながら予算編成の過程で対象な…",
+   "source": "NHK 政治",
+   "published": "2026-11-16T18:55:40+09:00",
+   "theme": "economy",
+   "score": 30.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "片山財務相 消費税減税法案 支援金の対象“データ精査し確定”",
+    "headline": "片山財務相 消費税減税法案 支援金の対象“データ精査し確定”",
+    "subhead": "経済・市場・企業の具体例として読む",
+    "lead": "食料品の消費税減税関連法案をめぐり片山財務大臣は、高市総理大臣が所得に応じた支援金の対象を勤労者の5割以上とする方向で検討する考えを示したことを受けて、最新のデータを精査しながら予算編成の過程で対象な…",
+    "sources": "NHK 政治",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "市場メカニズムに委ねるか、政府が介入して是正するか",
+    "pros": [
+     "市場メカニズムに委ねる"
+    ],
+    "cons": [
+     "政府が介入して是正する"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "市場の失敗",
+      "definition": ""
+     },
+     {
+      "term": "インセンティブ",
+      "definition": ""
+     },
+     {
+      "term": "トレードオフ",
+      "definition": ""
+     },
+     {
+      "term": "財政の持続可能性",
+      "definition": ""
+     }
+    ],
+    "question": "この経済ニュースが家計・企業・政府にどう影響するかを整理し、望ましい政策対応を論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-18"
+  },
+  {
+   "title": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261129de83362",
+   "summary": "スタートアップ企業の「Sakana AI」の伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けた準備を進めていることを明らかにしました。生成AIを専門に手がける企業の上場は国内で初めてになるとみ…",
+   "source": "NHK 科学・医療",
+   "published": "2026-11-30T07:51:00+09:00",
+   "theme": "ai",
+   "score": 21.0,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+    "headline": "生成AI専門企業「Sakana AI」 早ければ来年の上場目指す",
+    "subhead": "AI・デジタル社会の具体例として読む",
+    "lead": "スタートアップ企業の「Sakana AI」の伊藤錬社長がNHKのインタビューに応じ、株式の上場に向けた準備を進めていることを明らかにしました。生成AIを専門に手がける企業の上場は国内で初めてになるとみ…",
+    "sources": "NHK 科学・医療",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "技術革新による効率化・新産業創出か、雇用の置き換え・格差拡大か",
+    "pros": [
+     "技術革新による効率化・新産業創出"
+    ],
+    "cons": [
+     "雇用の置き換え・格差拡大"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "技術的失業",
+      "definition": ""
+     },
+     {
+      "term": "デジタル・デバイド",
+      "definition": ""
+     },
+     {
+      "term": "アルゴリズムの透明性",
+      "definition": ""
+     },
+     {
+      "term": "プラットフォーム規制",
+      "definition": ""
+     }
+    ],
+    "question": "この技術が社会に広がるとき、誰が得をし誰が損をするのかを整理し、望ましいルールのあり方を提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-30"
+  }
+ ],
+ "english": [
+  {
+   "title": "New study finds Google car searches losing ground as social media, AI vehicle recommendations surge",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTks3X0hwd0k3c0pPekhod2ZoQndJbHJsWXBueU9uRnAwWV9VblNnWkt6d2ExQkxadXBWOHkyekN1M2FvX2JKTjdCLTAtQ3pxaHFwQ1R2Z2xoUkRvNXc0cTR4cVpvN0JQRFpFLVFPUF9JQnQxdHJvZ29tOXRReVhsVFpMOVhGTU05cjdNYlR0RXVYc0xwdE8wV29rM3psamdUTm9XV2Q4anBNcTFZb2h1dEJBMFVmbG53NkZLOTlfdXA0cGMyaUhDYTVuWQ?oc=5",
+   "summary": "",
+   "source": "Car Dealership Guy News",
+   "published": "2026-11-23T08:39:13+00:00",
+   "theme": "tech",
+   "score": 8,
+   "paper": {
+    "index_line": "New study finds Google car searches losing ground as social media, AI vehicle recommendations surge",
+    "headline": "New study finds Google car searches losing ground as social media, AI vehicle recommendations surge",
+    "subhead": "テクノロジーと社会",
+    "lead": "",
+    "sources": "Car Dealership Guy News",
+    "what_happened": "",
+    "keio_angle": "AI・SNS・プライバシーは経済・商の両方で近年頻出。技術の「便益」と「副作用（格差・依存・監視）」の両面で書かれることが多い。",
+    "vocab": [
+     {
+      "en": "automation",
+      "ja": "自動化"
+     },
+     {
+      "en": "surveillance",
+      "ja": "監視"
+     },
+     {
+      "en": "privacy",
+      "ja": "プライバシー"
+     },
+     {
+      "en": "algorithm",
+      "ja": "アルゴリズム"
+     },
+     {
+      "en": "disrupt",
+      "ja": "（既存の秩序を）混乱・一新させる"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-24"
+  },
+  {
+   "title": "Fossil fuel lobbyists are trying to derail climate action once again at COP31. Can they be stopped?",
+   "link": "https://theconversation.com/fossil-fuel-lobbyists-are-trying-to-derail-climate-action-once-again-at-cop31-can-they-be-stopped-294668",
+   "summary": "The whole point of this summit is to address climate change. Why are fossil fuel cheerleaders still allowed in the door?",
+   "source": "The Conversation",
+   "published": "2026-11-19T03:55:07Z",
+   "theme": "environment",
+   "score": 8,
+   "paper": {
+    "index_line": "Fossil fuel lobbyists are trying to derail climate action once again at COP31. Can they be stopped?",
+    "headline": "Fossil fuel lobbyists are trying to derail climate action once again at COP31. Can they be stopped?",
+    "subhead": "環境・エネルギー",
+    "lead": "The whole point of this summit is to address climate change. Why are fossil fuel cheerleaders still allowed in the door?",
+    "sources": "The Conversation",
+    "what_happened": "",
+    "keio_angle": "気候変動は「外部性」「共有地の悲劇」など経済学の概念と結びつけて出題されやすい。",
+    "vocab": [
+     {
+      "en": "emissions",
+      "ja": "排出（量）"
+     },
+     {
+      "en": "externality",
+      "ja": "外部性"
+     },
+     {
+      "en": "sustainable",
+      "ja": "持続可能な"
+     },
+     {
+      "en": "fossil fuel",
+      "ja": "化石燃料"
+     },
+     {
+      "en": "mitigate",
+      "ja": "緩和する"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-20"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
