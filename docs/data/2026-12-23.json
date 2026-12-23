@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-23",
+ "mode": "review",
+ "issue": 82,
+ "theme": "教育・学び",
+ "essays": [
+  {
+   "title": "Children at risk as ‘weaponisation of aid’ surges in conflict zones, analysis finds",
+   "link": "https://www.theguardian.com/global-development/2026/nov/18/aid-denial-humanitarian-children-save-the-children-un",
+   "summary": "New assessment shows large increase in cases where access to humanitarian help is deliberately restricted, with most incidents in PalestineThe “weaponisation” of aid is becoming normalised, with new analysis revealing that deliberate holding back of humanitarian help to children in conflict zones ha",
+   "source": "The Guardian Global development",
+   "published": "2026-11-18T05:00:32+00:00",
+   "lang": "en",
+   "theme": "global",
+   "score": 24.0,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "Children at risk as ‘weaponisation of aid’ surges in conflict zones, analysis finds",
+    "headline": "Children at risk as ‘weaponisation of aid’ surges in conflict zones, analysis finds",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "New assessment shows large increase in cases where access to humanitarian help is deliberately restricted, with most incidents in PalestineThe “weaponisation” of aid is becoming normalised, with new analysis revealing that deliberate holding back of humanitarian help to children in conflict zones ha",
+    "sources": "The Guardian Global development",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-27"
+  },
+  {
+   "title": "【高槻市】音楽や伝統文化、アートを楽しもう！11月15日、高槻城公園芸術文化劇場で「こども文化祭」開催",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKRXg0WnRlamZWSlY2ajFocEl5ZlFmZnU5TjUtdUxmeDF0blpuX0ZkbnIzV0llU19udXVOaEFick43cFFjSG9JazJQQkl0elNHNjF6bFNobmFjYjN5YjRIMVRQTmd4M2Q4bUY3b0gzc0VRQQ?oc=5",
+   "summary": "",
+   "source": "号外NET 高槻市・島本町",
+   "published": "2026-11-06T23:14:43+00:00",
+   "theme": "culture",
+   "score": 18.0,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "【高槻市】音楽や伝統文化、アートを楽しもう！11月15日、高槻城公園芸術文化劇場で「こども文化祭」開催",
+    "headline": "【高槻市】音楽や伝統文化、アートを楽しもう！11月15日、高槻城公園芸術文化劇場で「こども文化祭」開催",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "",
+    "sources": "号外NET 高槻市・島本町",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-07"
+  }
+ ],
+ "english": [
+  {
+   "title": "Trump threatens ban on US firms building AI data centres overseas",
+   "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
+   "source": "BBC Business",
+   "published": "2026-11-20T20:54:12+00:00",
+   "theme": "tech",
+   "score": 8,
+   "paper": {
+    "index_line": "Trump threatens ban on US firms building AI data centres overseas",
+    "headline": "Trump threatens ban on US firms building AI data centres overseas",
+    "subhead": "テクノロジーと社会",
+    "lead": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
+    "sources": "BBC Business",
+    "what_happened": "",
+    "keio_angle": "AI・SNS・プライバシーは経済・商の両方で近年頻出。技術の「便益」と「副作用（格差・依存・監視）」の両面で書かれることが多い。",
+    "vocab": [
+     {
+      "en": "automation",
+      "ja": "自動化"
+     },
+     {
+      "en": "surveillance",
+      "ja": "監視"
+     },
+     {
+      "en": "privacy",
+      "ja": "プライバシー"
+     },
+     {
+      "en": "algorithm",
+      "ja": "アルゴリズム"
+     },
+     {
+      "en": "disrupt",
+      "ja": "（既存の秩序を）混乱・一新させる"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-21"
+  },
+  {
+   "title": "Yale Study Finds Expanding Marijuana Retail Licenses in Washington by 10% Could Save Consumers $7.6 Million Annually",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZndwdFdMQ1lkLWVmN0YxNVBVVHhVcDJBUkxDT0M1LS1tdUhhSy13ME9Fcm01X1VkQmNRZzhuVlhnYXhPWWRxbnJ2elREM1RNRW5LYmpIaER2SEozWkNtX0JOeG9wX285SDEyc3FCd3B5RENCVG5FNWM2cGgwRFdlMDdSUlB0ekZzLUQzaUVLdlE5Z1N1aEp0QXVhQ3Jha1RJRy0wRFN3dWl1OHhRblNxdXNIN2RWa3pjai03MkpVeUlOMW1YTldjVW5faHp2RTFzZ3RMQ3lEemYxTnVJampQeWZ5ekxzcUIwMFE?oc=5",
+   "summary": "",
+   "source": "The Marijuana Herald",
+   "published": "2026-11-19T15:25:28+00:00",
+   "theme": "business",
+   "score": 8,
+   "paper": {
+    "index_line": "Yale Study Finds Expanding Marijuana Retail Licenses in Washington by 10% Could Save Consumers $7.6 Million Annually",
+    "headline": "Yale Study Finds Expanding Marijuana Retail Licenses in Washington by 10% Could Save Consumers $7.6 Million Annually",
+    "subhead": "ビジネス・経営・消費",
+    "lead": "",
+    "sources": "The Marijuana Herald",
+    "what_happened": "",
+    "keio_angle": "商学部の長文ではマーケティング・消費者行動・企業戦略が定番。「なぜ人は買うのか」という行動経済学の視点が効く。",
+    "vocab": [
+     {
+      "en": "consumer behavior",
+      "ja": "消費者行動"
+     },
+     {
+      "en": "revenue",
+      "ja": "収益"
+     },
+     {
+      "en": "brand loyalty",
+      "ja": "ブランドへの愛着"
+     },
+     {
+      "en": "competitor",
+      "ja": "競合他社"
+     },
+     {
+      "en": "stakeholder",
+      "ja": "利害関係者"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-20"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
