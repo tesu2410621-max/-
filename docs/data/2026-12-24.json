@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-24",
+ "mode": "review",
+ "issue": 83,
+ "theme": "経済・市場・企業",
+ "essays": [
+  {
+   "title": "中国 独自の宇宙ステーションにパキスタン人宇宙飛行士初参加",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261125de80985",
+   "summary": "中国は25日、有人宇宙船「神舟24号」を打ち上げ、独自の宇宙ステーションにパキスタン人の宇宙飛行士を送り込みました。中国の有人宇宙飛行計画に外国人の宇宙飛行士が参加するのは初めてで、宇宙分野での国際協…",
+   "source": "NHK 科学・医療",
+   "published": "2026-11-25T18:23:00+09:00",
+   "theme": "science",
+   "score": 21.0,
+   "faculty": "kankyo",
+   "faculties": [
+    "kankyo"
+   ],
+   "paper": {
+    "index_line": "中国 独自の宇宙ステーションにパキスタン人宇宙飛行士初参加",
+    "headline": "中国 独自の宇宙ステーションにパキスタン人宇宙飛行士初参加",
+    "subhead": "科学技術・生命・デザインの具体例として読む",
+    "lead": "中国は25日、有人宇宙船「神舟24号」を打ち上げ、独自の宇宙ステーションにパキスタン人の宇宙飛行士を送り込みました。中国の有人宇宙飛行計画に外国人の宇宙飛行士が参加するのは初めてで、宇宙分野での国際協…",
+    "sources": "NHK 科学・医療",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "研究・技術開発の自由と恩恵か、倫理的限界・予期せぬリスクか",
+    "pros": [
+     "研究・技術開発の自由と恩恵"
+    ],
+    "cons": [
+     "倫理的限界・予期せぬリスク"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "科学技術の倫理",
+      "definition": ""
+     },
+     {
+      "term": "予防原則",
+      "definition": ""
+     },
+     {
+      "term": "オープンイノベーション",
+      "definition": ""
+     },
+     {
+      "term": "人間中心設計",
+      "definition": ""
+     }
+    ],
+    "question": "この技術・研究成果を社会に実装するとしたら、どんな仕組みをデザインするか。課題とあわせて提案せよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-28"
+  },
+  {
+   "title": "デパート各社福袋発表 物価高や消費税減税見据えた福袋も",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261104de70488",
+   "summary": "大手デパート各社は4日、来年2027年の正月の初売りなどで販売する福袋を発表しました。各社とも物価上昇や来年の食料品の消費税減税を見据えた福袋の販売などに力を入れています。",
+   "source": "NHK 経済",
+   "published": "2026-11-04T18:31:00+09:00",
+   "theme": "economy",
+   "score": 30.0,
+   "faculty": "sogo",
+   "faculties": [
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "デパート各社福袋発表 物価高や消費税減税見据えた福袋も",
+    "headline": "デパート各社福袋発表 物価高や消費税減税見据えた福袋も",
+    "subhead": "経済・市場・企業の具体例として読む",
+    "lead": "大手デパート各社は4日、来年2027年の正月の初売りなどで販売する福袋を発表しました。各社とも物価上昇や来年の食料品の消費税減税を見据えた福袋の販売などに力を入れています。",
+    "sources": "NHK 経済",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "市場メカニズムに委ねるか、政府が介入して是正するか",
+    "pros": [
+     "市場メカニズムに委ねる"
+    ],
+    "cons": [
+     "政府が介入して是正する"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "市場の失敗",
+      "definition": ""
+     },
+     {
+      "term": "インセンティブ",
+      "definition": ""
+     },
+     {
+      "term": "トレードオフ",
+      "definition": ""
+     },
+     {
+      "term": "財政の持続可能性",
+      "definition": ""
+     }
+    ],
+    "question": "この経済ニュースが家計・企業・政府にどう影響するかを整理し、望ましい政策対応を論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-06"
+  }
+ ],
+ "english": [
+  {
+   "title": "Business Council of Australia more aligned with fossil fuel industry than its members’ values, analysis finds",
+   "link": "https://www.theguardian.com/australia-news/2026/nov/19/bca-policy-energy-companies-members-climate-concerns",
+   "summary": "Research by InfluenceMap raises questions about association’s policies and representation, particularly around advocacy for new gas suppliesGet our breaking news email, free app or daily news podcastThe Business Council of Australia is lobbying for gas expansion policies that clash with the climate ",
+   "source": "The Guardian Environment",
+   "published": "2026-11-18T14:00:02+00:00",
+   "theme": "business",
+   "score": 8,
+   "paper": {
+    "index_line": "Business Council of Australia more aligned with fossil fuel industry than its members’ values, analysis finds",
+    "headline": "Business Council of Australia more aligned with fossil fuel industry than its members’ values, analysis finds",
+    "subhead": "ビジネス・経営・消費",
+    "lead": "Research by InfluenceMap raises questions about association’s policies and representation, particularly around advocacy for new gas suppliesGet our breaking news email, free app or daily news podcastThe Business Council of Australia is lobbying for gas expansion policies that clash with the climate ",
+    "sources": "The Guardian Environment",
+    "what_happened": "",
+    "keio_angle": "商学部の長文ではマーケティング・消費者行動・企業戦略が定番。「なぜ人は買うのか」という行動経済学の視点が効く。",
+    "vocab": [
+     {
+      "en": "consumer behavior",
+      "ja": "消費者行動"
+     },
+     {
+      "en": "revenue",
+      "ja": "収益"
+     },
+     {
+      "en": "brand loyalty",
+      "ja": "ブランドへの愛着"
+     },
+     {
+      "en": "competitor",
+      "ja": "競合他社"
+     },
+     {
+      "en": "stakeholder",
+      "ja": "利害関係者"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-19"
+  },
+  {
+   "title": "30% of Podcast Consumers Have Used AI to Discover Podcasts, But Most Reject AI-Generated Hosts, Sounds Profitable Research Reveals",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kVTVrRXBUdmR3aUI0LUhickZydmhXOXliQVZlVmZhZHg4ei04LUxScEpYZm9KOW9fNWw5bHlXSzhvTzFNejdzX2xBRU5BMXNBMU1RWEdER2RrNjIxME1iUERmUjU0QWpGRmlBLQ?oc=5",
+   "summary": "",
+   "source": "Podnews",
+   "published": "2026-11-17T10:00:00+00:00",
+   "theme": "tech",
+   "score": 8,
+   "paper": {
+    "index_line": "30% of Podcast Consumers Have Used AI to Discover Podcasts, But Most Reject AI-Generated Hosts, Sounds Profitable Research Reveals",
+    "headline": "30% of Podcast Consumers Have Used AI to Discover Podcasts, But Most Reject AI-Generated Hosts, Sounds Profitable Research Reveals",
+    "subhead": "テクノロジーと社会",
+    "lead": "",
+    "sources": "Podnews",
+    "what_happened": "",
+    "keio_angle": "AI・SNS・プライバシーは経済・商の両方で近年頻出。技術の「便益」と「副作用（格差・依存・監視）」の両面で書かれることが多い。",
+    "vocab": [
+     {
+      "en": "automation",
+      "ja": "自動化"
+     },
+     {
+      "en": "surveillance",
+      "ja": "監視"
+     },
+     {
+      "en": "privacy",
+      "ja": "プライバシー"
+     },
+     {
+      "en": "algorithm",
+      "ja": "アルゴリズム"
+     },
+     {
+      "en": "disrupt",
+      "ja": "（既存の秩序を）混乱・一新させる"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-18"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
