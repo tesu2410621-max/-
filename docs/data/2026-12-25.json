@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-25",
+ "mode": "review",
+ "issue": 84,
+ "theme": "文化・言語・歴史・メディア",
+ "essays": [
+  {
+   "title": "「世界に誇れる文化財守り伝える」京都銀行が定期預金総額に応じ寄付 京都市などと文化財保全協定",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kb1pPcnI3OVBjQXliTkJWeWFQeGVIYzJpQlVsbU1ZakUtMXpvOVkyOWFPZWlSSFQtam01MktoVndPSjlaaGZVajYzMWk4alA1Z29VR0RMQk4?oc=5",
+   "summary": "",
+   "source": "京都新聞デジタル",
+   "published": "2026-10-29T21:00:00+00:00",
+   "theme": "culture",
+   "score": 18.0,
+   "faculty": "bun",
+   "faculties": [
+    "bun"
+   ],
+   "paper": {
+    "index_line": "「世界に誇れる文化財守り伝える」京都銀行が定期預金総額に応じ寄付 京都市などと文化財保全協定",
+    "headline": "「世界に誇れる文化財守り伝える」京都銀行が定期預金総額に応じ寄付 京都市などと文化財保全協定",
+    "subhead": "文化・言語・歴史・メディアの具体例として読む",
+    "lead": "",
+    "sources": "京都新聞デジタル",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "伝統・固有性の継承か、変化・グローバル化への適応か",
+    "pros": [
+     "伝統・固有性の継承"
+    ],
+    "cons": [
+     "変化・グローバル化への適応"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "アイデンティティ",
+      "definition": ""
+     },
+     {
+      "term": "集合的記憶",
+      "definition": ""
+     },
+     {
+      "term": "文化相対主義",
+      "definition": ""
+     },
+     {
+      "term": "他者理解",
+      "definition": ""
+     }
+    ],
+    "question": "このニュースを手がかりに、人間にとって文化（言葉・歴史・芸術）が持つ意味について考えを述べよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-10-30"
+  },
+  {
+   "title": "国連人口基金トップ “紛争地域の若者増加 国際支援の継続を”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261119de78674",
+   "summary": "世界の人口に関する白書の発表にあわせて、国連人口基金のトップがインタビューに応じ、紛争地域の近くに暮らす若者が増えるなど、若い世代を取り巻く環境は厳しさを増しているとしたうえで、国際社会からの継続的な…",
+   "source": "NHK 国際",
+   "published": "2026-11-19T20:20:00+09:00",
+   "theme": "global",
+   "score": 24.0,
+   "faculty": "hou",
+   "faculties": [
+    "hou",
+    "sogo"
+   ],
+   "paper": {
+    "index_line": "国連人口基金トップ “紛争地域の若者増加 国際支援の継続を”",
+    "headline": "国連人口基金トップ “紛争地域の若者増加 国際支援の継続を”",
+    "subhead": "国際関係・安全保障の具体例として読む",
+    "lead": "世界の人口に関する白書の発表にあわせて、国連人口基金のトップがインタビューに応じ、紛争地域の近くに暮らす若者が増えるなど、若い世代を取り巻く環境は厳しさを増しているとしたうえで、国際社会からの継続的な…",
+    "sources": "NHK 国際",
+    "what_happened": "",
+    "context_title": "なぜ重要か",
+    "context": "",
+    "points": [],
+    "issue": "国益の追求か、国際協調・人道か",
+    "pros": [
+     "国益の追求"
+    ],
+    "cons": [
+     "国際協調・人道"
+    ],
+    "connection": "",
+    "keywords": [
+     {
+      "term": "安全保障のジレンマ",
+      "definition": ""
+     },
+     {
+      "term": "ソフトパワー",
+      "definition": ""
+     },
+     {
+      "term": "経済安全保障",
+      "definition": ""
+     },
+     {
+      "term": "グローバル・ガバナンス",
+      "definition": ""
+     }
+    ],
+    "question": "この国際問題に対し、日本はどのような立場・行動をとるべきか。複数の立場を比較して論じよ。",
+    "answer_claim": "",
+    "answer_reason": "",
+    "answer_plan": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-25"
+  }
+ ],
+ "english": [
+  {
+   "title": "THE AI TRUST DIVIDE: NEW SURVEY REVEALS HOW CONSUMERS FEEL ABOUT AI-GENERATED ADVERTISING",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcVNVR09faklDT0cwM0hnODl0YS01SnJHT2loazVGeU56c1RCR1I3WExGSE1VbUVyRnJxeHRjbHlpemFBUU9OT0ktTlFsN3owVTA0UGV2SGcydnc1UU53V2pLLVZ4dDF5VjFOOHViT21YaXlQT0ZiMXF6MDY1c2JpYzlmeTdNZS1XR05Td19OdFZVWUtLMVpSY0ZOb05XSmdMbEZsNGFhLWY5X2VhN24zVlNudE9uVFhJNkRnaEQycEZMd0hmMHljQURfV2xWQlJpWHIyelZtY0tId2hPUGpv?oc=5",
+   "summary": "",
+   "source": "StreetInsider",
+   "published": "2026-11-17T19:24:48+00:00",
+   "theme": "business",
+   "score": 8,
+   "paper": {
+    "index_line": "THE AI TRUST DIVIDE: NEW SURVEY REVEALS HOW CONSUMERS FEEL ABOUT AI-GENERATED ADVERTISING",
+    "headline": "THE AI TRUST DIVIDE: NEW SURVEY REVEALS HOW CONSUMERS FEEL ABOUT AI-GENERATED ADVERTISING",
+    "subhead": "ビジネス・経営・消費",
+    "lead": "",
+    "sources": "StreetInsider",
+    "what_happened": "",
+    "keio_angle": "商学部の長文ではマーケティング・消費者行動・企業戦略が定番。「なぜ人は買うのか」という行動経済学の視点が効く。",
+    "vocab": [
+     {
+      "en": "consumer behavior",
+      "ja": "消費者行動"
+     },
+     {
+      "en": "revenue",
+      "ja": "収益"
+     },
+     {
+      "en": "brand loyalty",
+      "ja": "ブランドへの愛着"
+     },
+     {
+      "en": "competitor",
+      "ja": "競合他社"
+     },
+     {
+      "en": "stakeholder",
+      "ja": "利害関係者"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-18"
+  },
+  {
+   "title": "Fed Study: AI Data Centers vs Productivity Gains",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOallabEpXY0N5VTMwMFBXenVOMk5pMzh2aWF3WC1zdEhsczlqcWVKT05fX2ZGTDZxQ0IzWTZ4V1VlcTJ2TVJTTTR2Nms1ampKRktpcF9Ha2VhbDR2MDB0aHo1Q1c4SGpGSlpUT3lhY2ZmMHJMRnVnTGtCdS0yLUY1TkhB?oc=5",
+   "summary": "",
+   "source": "CASRAI",
+   "published": "2026-11-15T22:58:56+00:00",
+   "theme": "tech",
+   "score": 8,
+   "paper": {
+    "index_line": "Fed Study: AI Data Centers vs Productivity Gains",
+    "headline": "Fed Study: AI Data Centers vs Productivity Gains",
+    "subhead": "テクノロジーと社会",
+    "lead": "",
+    "sources": "CASRAI",
+    "what_happened": "",
+    "keio_angle": "AI・SNS・プライバシーは経済・商の両方で近年頻出。技術の「便益」と「副作用（格差・依存・監視）」の両面で書かれることが多い。",
+    "vocab": [
+     {
+      "en": "automation",
+      "ja": "自動化"
+     },
+     {
+      "en": "surveillance",
+      "ja": "監視"
+     },
+     {
+      "en": "privacy",
+      "ja": "プライバシー"
+     },
+     {
+      "en": "algorithm",
+      "ja": "アルゴリズム"
+     },
+     {
+      "en": "disrupt",
+      "ja": "（既存の秩序を）混乱・一新させる"
+     }
+    ],
+    "word_forms": [],
+    "example_en": "",
+    "example_ja": ""
+   },
+   "generated_by": "template",
+   "outside_window": false,
+   "from_date": "2026-11-16"
+  }
+ ],
+ "history": {
+  "index_line": "",
+  "paragraphs": []
+ },
+ "generated_by": "template"
+}
